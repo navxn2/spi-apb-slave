@@ -1,0 +1,17 @@
+# Icarus Verilog 12.0 regression, `make test` (all 5 testbenches, self-checking)
+iverilog -g2012 -o build/shift_reg.vvp tb/shift_reg_tb.v rtl/shift_reg.v
+cd build && vvp shift_reg.vvp | grep -E "PASS|FAIL"
+PASS: Shift Register
+iverilog -g2012 -o build/baud.vvp tb/spi_baud_generator_tb.v rtl/spi_baud_generator.v
+cd build && vvp baud.vvp | grep -E "PASS|FAIL"
+PASS: Baud Generator
+iverilog -g2012 -o build/ss.vvp tb/spi_slave_select_tb.v rtl/spi_slave_select.v
+cd build && vvp ss.vvp | grep -E "PASS|FAIL"
+PASS: Slave Select
+iverilog -g2012 -o build/apb.vvp tb/spi_apb_slave_tb.v rtl/spi_apb_slave.v
+cd build && vvp apb.vvp | grep -E "PASS|FAIL"
+PASS: APB Slave
+iverilog -g2012 -o build/top.vvp tb/spi_top_tb.v rtl/spi_top.v rtl/spi_apb_slave.v rtl/spi_baud_generator.v rtl/spi_slave_select.v rtl/shift_reg.v
+cd build && vvp top.vvp | grep -E "PASS|FAIL"
+PASS: SPI top, all tests
+All testbenches finished - check for PASS lines above.

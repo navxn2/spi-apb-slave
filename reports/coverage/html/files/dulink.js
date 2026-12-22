@@ -1,0 +1,2 @@
+var g_data = {"2":["work.shift_reg",91.97,1],"4":["work.spi_apb_slave",76.86,1],"6":["work.spi_baud_generator",91.01,1],"8":["work.spi_slave_select",87.24,1],"10":["work.spi_top",67.82,1]};
+processDuLinks(g_data);

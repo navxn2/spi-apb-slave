@@ -1,0 +1,73 @@
+ 
+****************************************
+Report : timing
+        -path full
+        -delay max
+        -max_paths 1
+Design : spi_top
+Version: X-2025.06
+Date   : Sun Dec 20 13:07:03 2026
+****************************************
+
+Operating Conditions: nom_pvt   Library: ssc_core
+Wire Load Model Mode: enclosed
+
+  Startpoint: u_apb/SPI_BR_reg[5]
+              (rising edge-triggered flip-flop clocked by clk)
+  Endpoint: u_ss/count_s_reg[5]
+            (rising edge-triggered flip-flop clocked by clk)
+  Path Group: clk
+  Path Type: max
+
+  Des/Clust/Port     Wire Load Model       Library
+  ------------------------------------------------
+  spi_top            5KGATES               ssc_core
+
+  Point                                    Incr       Path
+  -----------------------------------------------------------
+  clock clk (rise edge)                    0.00       0.00
+  clock network delay (ideal)              0.00       0.00
+  u_apb/SPI_BR_reg[5]/CLK (fdef2a3)        0.00       0.00 r
+  u_apb/SPI_BR_reg[5]/Q (fdef2a3)          0.74       0.74 r
+  U461/Y (and2a3)                          0.34       1.08 r
+  U466/Y (and2a3)                          0.34       1.41 r
+  U467/Y (inv1a2)                          0.30       1.71 f
+  U468/Y (ao1f2)                           0.26       1.97 r
+  U469/Y (inv1a2)                          0.37       2.34 f
+  U473/Y (mx2a2)                           0.42       2.76 f
+  U455/Y (and2a3)                          0.30       3.07 f
+  U456/Y (ao1f3)                           0.61       3.67 r
+  U482/Y (and2a3)                          0.47       4.14 r
+  U483/Y (and2a3)                          0.40       4.54 r
+  U500/Y (and2a3)                          0.44       4.98 r
+  U508/Y (and2a3)                          0.38       5.36 r
+  U512/Y (and2a6)                          0.28       5.63 r
+  U518/Y (and2a3)                          0.28       5.91 r
+  U523/Y (and2a3)                          0.33       6.25 r
+  U524/Y (inv1a3)                          0.24       6.48 f
+  U532/Y (xor2a2)                          0.39       6.87 f
+  U533/Y (and2a3)                          0.25       7.12 f
+  U534/Y (oa1f3)                           0.30       7.42 r
+  U453/Y (ao1f3)                           0.30       7.72 f
+  U576/Y (ao1f6)                           0.11       7.83 r
+  U577/CO (fac2a3)                         0.29       8.12 f
+  U578/Y (and3a3)                          0.23       8.35 f
+  U450/Y (ao1f6)                           0.84       9.19 r
+  U605/Y (inv1a6)                          0.34       9.53 f
+  U1022/Y (ao1a6)                          0.26       9.79 f
+  u_ss/count_s_reg[5]/D (fdef2a3)          0.00       9.79 f
+  data arrival time                                   9.79
+
+  clock clk (rise edge)                   10.00      10.00
+  clock network delay (ideal)              0.00      10.00
+  u_ss/count_s_reg[5]/CLK (fdef2a3)        0.00      10.00 r
+  library setup time                      -0.17       9.83
+  data required time                                  9.83
+  -----------------------------------------------------------
+  data required time                                  9.83
+  data arrival time                                  -9.79
+  -----------------------------------------------------------
+  slack (MET)                                         0.03
+
+
+1

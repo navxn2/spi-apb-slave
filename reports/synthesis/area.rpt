@@ -1,0 +1,31 @@
+ 
+****************************************
+Report : area
+Design : spi_top
+Version: X-2025.06
+Date   : Sun Dec 20 13:07:03 2026
+****************************************
+
+Information: Updating design information... (UID-85)
+Library(s) Used:
+
+    ssc_core (File: /home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db)
+
+Number of ports:                           31
+Number of nets:                           695
+Number of cells:                          678
+Number of combinational cells:            575
+Number of sequential cells:               101
+Number of macros/black boxes:               1
+Number of buf/inv:                        121
+Number of references:                      24
+
+Combinational area:              14439.040009
+Buf/Inv area:                     1317.050018
+Noncombinational area:           13680.449692
+Macro/Black Box area:               70.430000
+Net Interconnect area:           71203.165630
+
+Total cell area:                 28189.919701
+Total area:                      99393.085331
+1

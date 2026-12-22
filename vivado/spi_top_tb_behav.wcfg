@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="spi_top_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="spi_top_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="999995fs"></ZoomStartTime>
+      <ZoomEndTime time="1000002fs"></ZoomEndTime>
+      <Cursor1Time time="1000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="114"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="32" />
+   <wvobject fp_name="/spi_top_tb/PCLK" type="logic">
+      <obj_property name="ElementShortName">PCLK</obj_property>
+      <obj_property name="ObjectShortName">PCLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PRESET_n" type="logic">
+      <obj_property name="ElementShortName">PRESET_n</obj_property>
+      <obj_property name="ObjectShortName">PRESET_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PWRITE" type="logic">
+      <obj_property name="ElementShortName">PWRITE</obj_property>
+      <obj_property name="ObjectShortName">PWRITE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PSEL" type="logic">
+      <obj_property name="ElementShortName">PSEL</obj_property>
+      <obj_property name="ObjectShortName">PSEL</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PENABLE" type="logic">
+      <obj_property name="ElementShortName">PENABLE</obj_property>
+      <obj_property name="ObjectShortName">PENABLE</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PADDR" type="array">
+      <obj_property name="ElementShortName">PADDR[2:0]</obj_property>
+      <obj_property name="ObjectShortName">PADDR[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PWDATA" type="array">
+      <obj_property name="ElementShortName">PWDATA[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PWDATA[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/miso" type="logic">
+      <obj_property name="ElementShortName">miso</obj_property>
+      <obj_property name="ObjectShortName">miso</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PRDATA" type="array">
+      <obj_property name="ElementShortName">PRDATA[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PRDATA[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PREADY" type="logic">
+      <obj_property name="ElementShortName">PREADY</obj_property>
+      <obj_property name="ObjectShortName">PREADY</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/PSLVERR" type="logic">
+      <obj_property name="ElementShortName">PSLVERR</obj_property>
+      <obj_property name="ObjectShortName">PSLVERR</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/ss" type="logic">
+      <obj_property name="ElementShortName">ss</obj_property>
+      <obj_property name="ObjectShortName">ss</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/sclk" type="logic">
+      <obj_property name="ElementShortName">sclk</obj_property>
+      <obj_property name="ObjectShortName">sclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/mosi" type="logic">
+      <obj_property name="ElementShortName">mosi</obj_property>
+      <obj_property name="ObjectShortName">mosi</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/irq" type="logic">
+      <obj_property name="ElementShortName">irq</obj_property>
+      <obj_property name="ObjectShortName">irq</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/edges" type="array">
+      <obj_property name="ElementShortName">edges[31:0]</obj_property>
+      <obj_property name="ObjectShortName">edges[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/ti" type="array">
+      <obj_property name="ElementShortName">ti[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ti[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/ri" type="array">
+      <obj_property name="ElementShortName">ri[31:0]</obj_property>
+      <obj_property name="ObjectShortName">ri[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/mode" type="array">
+      <obj_property name="ElementShortName">mode[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mode[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/lsb" type="array">
+      <obj_property name="ElementShortName">lsb[31:0]</obj_property>
+      <obj_property name="ObjectShortName">lsb[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/low" type="array">
+      <obj_property name="ElementShortName">low[31:0]</obj_property>
+      <obj_property name="ObjectShortName">low[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/busy" type="logic">
+      <obj_property name="ElementShortName">busy</obj_property>
+      <obj_property name="ObjectShortName">busy</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/cpol" type="logic">
+      <obj_property name="ElementShortName">cpol</obj_property>
+      <obj_property name="ObjectShortName">cpol</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/cpha" type="logic">
+      <obj_property name="ElementShortName">cpha</obj_property>
+      <obj_property name="ObjectShortName">cpha</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/lsbfe" type="logic">
+      <obj_property name="ElementShortName">lsbfe</obj_property>
+      <obj_property name="ObjectShortName">lsbfe</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/slave_tx" type="array">
+      <obj_property name="ElementShortName">slave_tx[7:0]</obj_property>
+      <obj_property name="ObjectShortName">slave_tx[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/slave_rx" type="array">
+      <obj_property name="ElementShortName">slave_rx[7:0]</obj_property>
+      <obj_property name="ObjectShortName">slave_rx[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/rd" type="array">
+      <obj_property name="ElementShortName">rd[7:0]</obj_property>
+      <obj_property name="ObjectShortName">rd[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/t_mosi" type="array">
+      <obj_property name="ElementShortName">t_mosi[63:0]</obj_property>
+      <obj_property name="ObjectShortName">t_mosi[63:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_top_tb/t_sample" type="array">
+      <obj_property name="ElementShortName">t_sample[63:0]</obj_property>
+      <obj_property name="ObjectShortName">t_sample[63:0]</obj_property>
+   </wvobject>
+</wave_config>

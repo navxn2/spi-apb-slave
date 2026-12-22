@@ -1,0 +1,2 @@
+var g_data = {"12":[11,"dut",1],"11":[-1,"shift_reg_tb",1],"14":[13,"dut",1],"13":[-1,"spi_apb_slave_tb",1],"16":[15,"dut",1],"15":[-1,"spi_baud_generator_tb",1],"18":[17,"dut",1],"17":[-1,"spi_slave_select_tb",1],"21":[20,"u_apb",1],"22":[20,"u_baud",1],"23":[20,"u_ss",1],"24":[20,"u_shift",1],"20":[19,"dut",1],"19":[-1,"spi_top_tb",1]};
+processInstLinks(g_data);

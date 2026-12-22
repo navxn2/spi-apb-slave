@@ -1,0 +1,2 @@
+var g_data = ["","shift_reg_tb.v","shift_reg.v","spi_apb_slave_tb.v","spi_apb_slave.v","spi_baud_generator_tb.v","spi_baud_generator.v","slave_select_tb.v","spi_slave_select.v","spi_top_tb.v","spi_top.v"];
+processSrcNamesData(g_data);

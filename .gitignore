@@ -1,0 +1,10 @@
+build/
+*.vvp
+*.vcd
+*.wdb
+*.jou
+*.ucdb
+work/
+dc_work/
+.Xil/
+*.backup.*

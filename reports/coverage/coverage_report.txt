@@ -1,0 +1,2289 @@
+QuestaSim-64 vcover 2024.1_2 Coverage Utility 2024.03 Mar 28 2024
+Start time: 12:36:38 on Dec 20,2026
+vcover report -details total.ucdb 
+Support of the MGLS_LICENSE_FILE and LM_LICENSE_FILE licensing environment variables will be discontinued starting with the 2025.1 release. Please update to using the SALT_LICENSE_SERVER variable.
+Please contact Siemens EDA Customer Support (https://support.sw.siemens.com/) for assistance.
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /shift_reg_tb/dut
+=== Design Unit: work.shift_reg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        24         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /shift_reg_tb/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File shift_reg.v
+------------------------------------IF Branch------------------------------------
+    30                                       124     Count coming in to IF
+    30              1                         62     
+    30              2                         62     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    33                                       132     Count coming in to IF
+    33              1                         66     
+    33              2                         66     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    35                                        77     Count coming in to IF
+    35              1                         38     
+    36              1                         39     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                        80     Count coming in to IF
+    38              1                         40     
+    39              1                         40     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    41                                        56     Count coming in to IF
+    41              1                          8     
+    41              2                         48     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    44                                       266     Count coming in to IF
+    44              1                          2     
+    52              1                        264     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                       264     Count coming in to IF
+    55              1                          8     
+    71              1                        256     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                         8     Count coming in to IF
+    58              1                          4     
+    58              2                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                         8     Count coming in to IF
+    62              1                          4     
+    66              1                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                         4     Count coming in to IF
+    64              1                          2     
+    65              1                          2     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                       256     Count coming in to IF
+    74              1                         60     
+                                             196     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       256     Count coming in to IF
+    80              1                         64     
+                                             192     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         3         2    60.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /shift_reg_tb/dut --
+
+  File shift_reg.v
+----------------Focused Condition View-------------------
+Line       74 Item    1  ((~ss_i && tx_flag) && (tx_count < 8))
+Condition totals: 2 of 3 input terms covered = 66.66%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+            ss_i         Y
+         tx_flag         Y
+  (tx_count < 8)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  ss_i_0                ((tx_count < 8) && tx_flag)   
+  Row   2:          1  ss_i_1                -                             
+  Row   3:          1  tx_flag_0             ~ss_i                         
+  Row   4:          1  tx_flag_1             ((tx_count < 8) && ~ss_i)     
+  Row   5:    ***0***  (tx_count < 8)_0      (~ss_i && tx_flag)            
+  Row   6:          1  (tx_count < 8)_1      (~ss_i && tx_flag)            
+
+----------------Focused Condition View-------------------
+Line       80 Item    1  (rx_flag && (rx_count < 8))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+         rx_flag         Y
+  (rx_count < 8)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rx_flag_0             -                             
+  Row   2:          1  rx_flag_1             (rx_count < 8)                
+  Row   3:    ***0***  (rx_count < 8)_0      rx_flag                       
+  Row   4:          1  (rx_count < 8)_1      rx_flag                       
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      9         7         2    77.77%
+
+================================Expression Details================================
+
+Expression Coverage for instance /shift_reg_tb/dut --
+
+  File shift_reg.v
+-----------Focused Expression View (Bimodal)------------
+Line       29 Item    1  ((cpol_i == cpha_i)? mosi_send_sclk_i: mosi_send_sclk0_i)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       32 Item    1  ((cpol_i == cpha_i)? miso_receive_sclk_i: miso_receive_sclk0_i)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       63 Item    1  (lsbfe_i? data_mosi_i[0]: data_mosi_i[7])
+Expression totals: 1 of 3 input terms covered = 33.33%
+
+        Input Term   Covered  Reason for no coverage                  Hint
+       -----------  --------  --------------------------------------  --------------
+           lsbfe_i         Y
+    data_mosi_i[0]         N  '_0' hit but '_1' is not hit           Hit '_1' for output ->1
+    data_mosi_i[7]         N  '_1' hit but '_0' is not hit           Hit '_0' for output ->0
+
+    Rows:   Hits(->0)   Hits(->1)  FEC Target            Non-masking condition(s)           
+
+---------  ----------  ----------  --------------------  -------------------------          
+ Row   1:           0           1  lsbfe_i_0             -                                  
+ Row   2:           1           0  lsbfe_i_1             -                                  
+ Row   3:           1           0  data_mosi_i[0]_0      lsbfe_i                            
+ Row   4:           0           0  data_mosi_i[0]_1      lsbfe_i                            
+ Row   5:           0           0  data_mosi_i[7]_0      ~lsbfe_i                           
+ Row   6:           0           1  data_mosi_i[7]_1      ~lsbfe_i                           
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      21        21         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /shift_reg_tb/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File shift_reg.v
+    28              1                        125     
+    31              1                        133     
+    34              1                         78     
+    37              1                         81     
+    40              1                         57     
+    42              1                        266     
+    46              1                          2     
+    47              1                          2     
+    48              1                          2     
+    49              1                          2     
+    50              1                          2     
+    57              1                          8     
+    58              1                          8     
+    59              1                          8     
+    60              1                          8     
+    63              1                          4     
+    67              1                          4     
+    76              1                         60     
+    77              1                         60     
+    82              1                         64     
+    83              1                         64     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        228        78       150    34.21%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /shift_reg_tb/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                            cpol_i           0           1           0           0           0           0           3       16.66 
+                                  data_miso_o[2-3]           0           0           0           0           0           0           3        0.00 
+                                  data_miso_o[5-6]           0           0           0           0           0           0           3        0.00 
+                                  data_mosi_i[0-7]           0           0           0           0           0           0           3        0.00 
+                                 shift_register[0]           0           0           0           0           0           0           3        0.00 
+                               shift_register[1-2]           0           1           0           0           0           0           3       16.66 
+                               shift_register[3-4]           0           0           0           0           0           0           3        0.00 
+                                 shift_register[5]           0           1           0           0           0           0           3       16.66 
+                                 shift_register[6]           0           0           0           0           0           0           3        0.00 
+                                 shift_register[7]           0           1           0           0           0           0           3       16.66 
+                                     temp_reg[2-3]           0           0           0           0           0           0           3        0.00 
+                                     temp_reg[5-6]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         62 
+Toggled Node Count   =         36 
+Untoggled Node Count =         26 
+
+Toggle Coverage      =      34.21% (78 of 228 bins)
+
+=================================================================================
+=== Instance: /spi_apb_slave_tb/dut
+=== Design Unit: work.spi_apb_slave
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        56        44        12    78.57%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_apb_slave_tb/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_apb_slave.v
+------------------------------------IF Branch------------------------------------
+    39                                        64     Count coming in to IF
+    39              1                          2     
+    40              1                         62     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    44                                       100     Count coming in to CASE
+    45              1                         29     
+    46              1                         56     
+    47              1                         14     
+    48              1                          1     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    45                                        29     Count coming in to IF
+    45              2                         14     
+    45              3                         15     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                        56     Count coming in to IF
+    46              2                         14     
+    46              3                         42     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                        42     Count coming in to IF
+    46              4                         28     
+    46              5                         14     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                        14     Count coming in to IF
+    47              2                         14     
+    47              3                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    61                                        14     Count coming in to IF
+    61              1                          2     
+    62              1                         12     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    66                                        12     Count coming in to CASE
+    67              1                          4     
+    68              1                          6     
+    69              1                          2     
+    70              1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                         4     Count coming in to IF
+    67              2                          2     
+    67              3                          2     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                         6     Count coming in to IF
+    68              2                          2     
+    68              3                          4     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                         4     Count coming in to IF
+    68              4                          1     
+    68              5                          3     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                         2     Count coming in to IF
+    69              2                    ***0***     
+    69              3                          2     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                         2     Count coming in to IF
+    69              4                          1     
+    69              5                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                        40     Count coming in to IF
+    80              1                          2     
+    88              1                         38     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                        38     Count coming in to IF
+    91              1                          1     
+    96              1                          1     
+                                              36     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                       38     Count coming in to IF
+    100             1                          9     
+                                              29     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    101                                        9     Count coming in to CASE
+    102             1                          4     
+    103             1                          3     
+    104             1                          1     
+    105             1                          1     
+    106             1                    ***0***     
+Branch totals: 4 hits of 5 branches = 80.00%
+
+------------------------------------IF Branch------------------------------------
+    132                                        7     Count coming in to IF
+    132             1                          7     
+    133             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    133                                  ***0***     Count coming in to IF
+    133             2                    ***0***     
+    134             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    134                                  ***0***     Count coming in to IF
+    134             2                    ***0***     
+    135             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    140                                       35     Count coming in to IF
+    140             1                          5     
+                                              30     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    141                                        5     Count coming in to CASE
+    142             1                          2     
+    143             1                    ***0***     
+    144             1                    ***0***     
+    145             1                          2     
+    146             1                          1     
+    147             1                    ***0***     
+Branch totals: 3 hits of 6 branches = 50.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         2         2    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_apb_slave_tb/dut --
+
+  File spi_apb_slave.v
+----------------Focused Condition View-------------------
+Line       45 Item    1  (PSEL_i && ~PENABLE_i)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+      PSEL_i         Y
+   PENABLE_i         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  PSEL_i_0              -                             
+  Row   2:          1  PSEL_i_1              ~PENABLE_i                    
+  Row   3:          1  PENABLE_i_0           PSEL_i                        
+  Row   4:    ***0***  PENABLE_i_1           PSEL_i                        
+
+----------------Focused Condition View-------------------
+Line       96 Item    1  (receive_data_i && mode_ok)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  receive_data_i         Y
+         mode_ok         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  receive_data_i_0      -                             
+  Row   2:          1  receive_data_i_1      mode_ok                       
+  Row   3:    ***0***  mode_ok_0             receive_data_i                
+  Row   4:          1  mode_ok_1             receive_data_i                
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     27        12        15    44.44%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_apb_slave_tb/dut --
+
+  File spi_apb_slave.v
+----------------Focused Expression View-----------------
+Line       52 Item    1  ((state == 2) && PWRITE_i)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       53 Item    1  ((state == 2) && ~PWRITE_i)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  (state == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       56 Item    1  ((state == 2) && ~tip_i)
+Expression totals: 1 of 2 input terms covered = 50.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (state == 2)         Y
+         tip_i         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (state == 2)_0        -                             
+  Row   2:          1  (state == 2)_1        ~tip_i                        
+  Row   3:          1  tip_i_0               (state == 2)                  
+  Row   4:    ***0***  tip_i_1               (state == 2)                  
+
+----------------Focused Expression View-----------------
+Line       74 Item    1  ((spi_mode_o == 0) || (spi_mode_o == 1))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       75 Item    1  (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spiswai_o ~& (spi_mode_o == 1)))
+Expression totals: 1 of 7 input terms covered = 14.28%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+         tx_pending         Y
+            mode_ok         N  '_0' not hit             Hit '_0'
+             mstr_o         N  '_0' not hit             Hit '_0'
+              tip_i         N  '_1' not hit             Hit '_1'
+        send_data_o         N  '_1' not hit             Hit '_1'
+          spiswai_o         N  No hits                  Hit '_0' and '_1'
+  (spi_mode_o == 1)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  tx_pending_0          -                             
+  Row   2:          1  tx_pending_1          ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && mstr_o && mode_ok)
+  Row   3:    ***0***  mode_ok_0             tx_pending                    
+  Row   4:          1  mode_ok_1             ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && mstr_o && tx_pending)
+  Row   5:    ***0***  mstr_o_0              (tx_pending && mode_ok)       
+  Row   6:          1  mstr_o_1              ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && (tx_pending && mode_ok))
+  Row   7:          1  tip_i_0               ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ((tx_pending && mode_ok) && mstr_o))
+  Row   8:    ***0***  tip_i_1               ((tx_pending && mode_ok) && mstr_o)
+  Row   9:          1  send_data_o_0         ((spiswai_o ~& (spi_mode_o == 1)) && (((tx_pending && mode_ok) && mstr_o) && ~tip_i))
+ Row   10:    ***0***  send_data_o_1         (((tx_pending && mode_ok) && mstr_o) && ~tip_i)
+ Row   11:    ***0***  spiswai_o_0           (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spi_mode_o == 1))
+ Row   12:    ***0***  spiswai_o_1           (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spi_mode_o == 1))
+ Row   13:    ***0***  (spi_mode_o == 1)_0   (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && spiswai_o)
+ Row   14:    ***0***  (spi_mode_o == 1)_1   (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && spiswai_o)
+
+----------------Focused Expression View-----------------
+Line       126 Item    1  (SPI_DR == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       127 Item    1  (SPI_DR != 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       128 Item    1  (((~ss_i && mstr_o) && modfen) && ~ssoe)
+Expression totals: 1 of 4 input terms covered = 25.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+        ss_i         Y
+      mstr_o         N  '_0' not hit             Hit '_0'
+      modfen         N  '_0' not hit             Hit '_0'
+        ssoe         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  ss_i_0                (~ssoe && modfen && mstr_o)   
+  Row   2:          1  ss_i_1                -                             
+  Row   3:    ***0***  mstr_o_0              ~ss_i                         
+  Row   4:          1  mstr_o_1              (~ssoe && modfen && ~ss_i)    
+  Row   5:    ***0***  modfen_0              (~ss_i && mstr_o)             
+  Row   6:          1  modfen_1              (~ssoe && (~ss_i && mstr_o))  
+  Row   7:          1  ssoe_0                ((~ss_i && mstr_o) && modfen) 
+  Row   8:    ***0***  ssoe_1                ((~ss_i && mstr_o) && modfen) 
+
+-----------Focused Expression View (Bimodal)------------
+Line       132 Item    1  ((spie ~| sptie)? 1'b0: ((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))))
+Expression totals: 0 of 5 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage                  Hint
+ -----------  --------  --------------------------------------  --------------
+        spie         N  '_0' hit but '_1' is not hit           Hit '_1' for output ->1
+       sptie         N  '_0' hit but '_1' is not hit           Hit '_1' for output ->1
+        spif         N  No hits                                Hit '_0' and '_1' for different outputs
+        modf         N  No hits                                Hit '_0' and '_1' for different outputs
+       sptef         N  No hits                                Hit '_0' and '_1' for different outputs
+
+    Rows:   Hits(->0)   Hits(->1)  FEC Target            Non-masking condition(s)                                                                                                                   
+
+---------  ----------  ----------  --------------------  -------------------------                                                                                                                  
+ Row   1:           1           0  spie_0                ~sptie, ~(spie ~| sptie), sptie                                                                                                            
+ Row   2:           0           0  spie_1                (((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))) && ~sptie), ~sptie, ~(spie && ~sptie)            
+ Row   3:           1           0  sptie_0               ~spie, spie                                                                                                                                
+ Row   4:           0           0  sptie_1               (((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))) && ~spie), spie, ~spie                           
+ Row   5:           0           0  spif_0                (~(spie ~| sptie) && (spie && ~sptie) && ~modf), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~modf && ~sptef)           
+ Row   6:           0           0  spif_1                (~(spie ~| sptie) && (spie && ~sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie))                                       
+ Row   7:           0           0  modf_0                (~(spie ~| sptie) && (spie && ~sptie) && ~spif), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~(spif || sptef))          
+ Row   8:           0           0  modf_1                (~(spie ~| sptie) && (spie && ~sptie) && ~spif), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~(spif || sptef))          
+ Row   9:           0           0  sptef_0               (~(spie ~| sptie) && ~(spie && ~sptie) && (~spie && sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~modf && ~spif)
+Row   10:           0           0  sptef_1               (~(spie ~| sptie) && ~(spie && ~sptie) && (~spie && sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~spif)         
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 10         8         2    80.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /spi_apb_slave_tb/dut --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  45                IDLE                   0
+  46               SETUP                   1
+  47              ENABLE                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                  22          
+                   SETUP                  28          
+                  ENABLE                  14          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  45                   0                  14          IDLE -> SETUP                 
+  46                   1                  14          SETUP -> ENABLE               
+  46                   2                  14          SETUP -> IDLE                 
+  47                   4                  14          ENABLE -> SETUP               
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  47                   3          ENABLE -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         4         1    80.00%
+FSM_ID: spi_mode_o
+    Current State Object : spi_mode_o
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  67             SPI_RUN                   0
+  68            SPI_WAIT                   1
+  69            SPI_STOP                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                 SPI_RUN                   6          
+                SPI_WAIT                   6          
+                SPI_STOP                   2          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  67                   0                   2          SPI_RUN -> SPI_WAIT           
+  68                   1                   1          SPI_WAIT -> SPI_STOP          
+  68                   2                   2          SPI_WAIT -> SPI_RUN           
+  69                   3                   1          SPI_STOP -> SPI_WAIT          
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  69                   4          SPI_STOP -> SPI_RUN 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         4         1    80.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      56        52         4    92.85%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_apb_slave_tb/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_apb_slave.v
+    38              1                         64     
+    39              1                          2     
+    40              1                         62     
+    43              1                        100     
+    45              1                         29     
+    46              1                         56     
+    47              1                         14     
+    48              1                          1     
+    52              1                         66     
+    53              1                         66     
+    55              1                         58     
+    56              1                         59     
+    60              1                         14     
+    61              1                          2     
+    62              1                         12     
+    65              1                         12     
+    67              1                          4     
+    68              1                          6     
+    69              1                          2     
+    70              1                    ***0***     
+    74              1                          8     
+    75              1                         20     
+    79              1                         40     
+    81              1                          2     
+    82              1                          2     
+    83              1                          2     
+    84              1                          2     
+    85              1                          2     
+    86              1                          2     
+    87              1                          2     
+    89              1                         38     
+    92              1                          1     
+    93              1                          1     
+    94              1                          1     
+    95              1                          1     
+    97              1                          1     
+    102             1                          4     
+    103             1                          3     
+    104             1                          1     
+    105             1                          1     
+    105             2                          1     
+    122             1                          3     
+    123             1                          3     
+    126             1                          5     
+    127             1                          5     
+    128             1                         10     
+    129             1                          8     
+    131             1                          9     
+    138             1                         35     
+    139             1                         35     
+    142             1                          2     
+    143             1                    ***0***     
+    144             1                    ***0***     
+    145             1                          2     
+    146             1                          1     
+    147             1                    ***0***     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        438       159       279    36.30%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_apb_slave_tb/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                       SPI_BR[0-2]           0           1           0           0           0           0           3       16.66 
+                                         SPI_BR[3]           0           0           0           0           0           0           3        0.00 
+                                       SPI_BR[4-6]           0           1           0           0           0           0           3       16.66 
+                                         SPI_BR[7]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_1[2]           1           0           0           0           0           0           3       16.66 
+                                       SPI_CR_1[5]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_1[7]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_2[0]           0           0           0           0           0           0           3        0.00 
+                                     SPI_CR_2[2-3]           0           0           0           0           0           0           3        0.00 
+                                     SPI_CR_2[5-7]           0           0           0           0           0           0           3        0.00 
+                                         SPI_DR[0]           0           1           0           0           0           0           3       16.66 
+                                         SPI_DR[3]           0           0           0           0           0           0           3        0.00 
+                                         SPI_DR[4]           0           1           0           0           0           0           3       16.66 
+                                         SPI_DR[6]           0           0           0           0           0           0           3        0.00 
+                                       SPI_SR[0-3]           0           0           0           0           0           0           3        0.00 
+                                         SPI_SR[6]           0           0           0           0           0           0           3        0.00 
+                                            cpha_o           1           0           0           0           0           0           3       16.66 
+                                  miso_data_i[2-3]           0           0           0           0           0           0           3        0.00 
+                                  miso_data_i[5-6]           0           0           0           0           0           0           3        0.00 
+                                    mosi_data_o[0]           0           0           0           0           0           0           3        0.00 
+                                  mosi_data_o[1-2]           0           1           0           0           0           0           3       16.66 
+                                  mosi_data_o[3-4]           0           0           0           0           0           0           3        0.00 
+                                    mosi_data_o[5]           0           1           0           0           0           0           3       16.66 
+                                    mosi_data_o[6]           0           0           0           0           0           0           3        0.00 
+                                    mosi_data_o[7]           0           1           0           0           0           0           3       16.66 
+                           spi_interrupt_request_o           0           0           0           0           0           0           3        0.00 
+                                              spie           0           0           0           0           0           0           3        0.00 
+                                       sppr_o[0-2]           0           1           0           0           0           0           3       16.66 
+                                        spr_o[0-2]           0           1           0           0           0           0           3       16.66 
+                                             sptie           0           0           0           0           0           0           3        0.00 
+                                             tip_i           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        119 
+Toggled Node Count   =         69 
+Untoggled Node Count =         50 
+
+Toggle Coverage      =      36.30% (159 of 438 bins)
+
+=================================================================================
+=== Instance: /spi_baud_generator_tb/dut
+=== Design Unit: work.spi_baud_generator
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        18        18         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_baud_generator_tb/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_baud_generator.v
+------------------------------------IF Branch------------------------------------
+    41                                        77     Count coming in to IF
+    41              1                         71     
+    41              2                          6     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                       484     Count coming in to IF
+    46              1                          2     
+    55              1                        482     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                       482     Count coming in to IF
+    62              1                        460     
+    87              1                         22     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                       460     Count coming in to IF
+    65              1                        197     
+    76              1                        263     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                       197     Count coming in to IF
+    70              1                         49     
+                                             148     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                       197     Count coming in to IF
+    73              1                         49     
+                                             148     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                       460     Count coming in to IF
+    79              1                        201     
+                                             259     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                       201     Count coming in to IF
+    81              1                         51     
+                                             150     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    83                                       201     Count coming in to IF
+    83              1                         50     
+                                             151     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      11        11         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_baud_generator_tb/dut --
+
+  File spi_baud_generator.v
+----------------Focused Condition View-------------------
+Line       40 Item    1  (half_period > 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       65 Item    1  (count_s == (half_period - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       70 Item    1  ((cpol_i == cpha_i) && ~sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  ((cpol_i != cpha_i) && sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (count_s == send_count)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       81 Item    1  ((cpol_i == cpha_i) && sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       83 Item    1  ((cpol_i != cpha_i) && ~sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_baud_generator_tb/dut --
+
+  File spi_baud_generator.v
+----------------Focused Expression View-----------------
+Line       29 Item    1  (~ss_i && ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i)))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       43 Item    1  (cpol_i ^ phase_s)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      25        25         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_baud_generator_tb/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_baud_generator.v
+    29              1                         29     
+    33              1                         78     
+    37              1                         78     
+    39              1                         79     
+    43              1                        206     
+    44              1                        484     
+    48              1                          2     
+    49              1                          2     
+    50              1                          2     
+    51              1                          2     
+    52              1                          2     
+    53              1                          2     
+    58              1                        482     
+    59              1                        482     
+    60              1                        482     
+    61              1                        482     
+    67              1                        197     
+    68              1                        197     
+    71              1                         49     
+    74              1                         49     
+    77              1                        263     
+    82              1                         51     
+    84              1                         50     
+    89              1                         22     
+    90              1                         22     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        206       107        99    51.94%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_baud_generator_tb/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                              BaudRateDivisor_o[0]           0           0           0           0           0           0           3        0.00 
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                     count_s[2-11]           0           0           0           0           0           0           3        0.00 
+                                            cpol_i           0           1           0           0           0           0           3       16.66 
+                                   half_period[11]           0           0           0           0           0           0           3        0.00 
+                                 send_count[10-11]           0           0           0           0           0           0           3        0.00 
+                                     spi_mode_i[1]           0           1           0           0           0           0           3       16.66 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         69 
+Toggled Node Count   =         52 
+Untoggled Node Count =         17 
+
+Toggle Coverage      =      51.94% (107 of 206 bins)
+
+=================================================================================
+=== Instance: /spi_slave_select_tb/dut
+=== Design Unit: work.spi_slave_select
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_slave_select_tb/dut
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_slave_select.v
+------------------------------------IF Branch------------------------------------
+    27                                       163     Count coming in to IF
+    27              1                          2     
+    31              1                          3     
+    35              1                        144     
+    39              1                         14     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                        12     Count coming in to IF
+    47              1                          2     
+    48              1                         10     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         4         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_slave_select_tb/dut --
+
+  File spi_slave_select.v
+----------------Focused Condition View-------------------
+Line       31 Item    1  (active && send_data_i)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       35 Item    1  (active && (count_s <= (target_s - 1)))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         6         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_slave_select_tb/dut --
+
+  File spi_slave_select.v
+----------------Focused Expression View-----------------
+Line       19 Item    1  (mstr_i && ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i)))
+Expression totals: 4 of 4 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       37 Item    1  (count_s == (target_s - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       38 Item    1  (count_s == (target_s - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      18        18         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_slave_select_tb/dut --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_slave_select.v
+    19              1                          6     
+    23              1                          5     
+    26              1                        163     
+    28              1                          2     
+    29              1                          2     
+    30              1                          2     
+    32              1                          3     
+    33              1                          3     
+    34              1                          3     
+    36              1                        144     
+    37              1                        144     
+    38              1                        144     
+    40              1                         14     
+    41              1                         14     
+    42              1                         14     
+    46              1                         12     
+    47              1                          2     
+    48              1                         10     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        212        65       147    30.66%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_slave_select_tb/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                              BaudRateDivisor_i[0]           0           0           0           0           0           0           3        0.00 
+                           BaudRateDivisor_i[4-11]           0           0           0           0           0           0           3        0.00 
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                            active           1           0           0           0           0           0           3       16.66 
+                                            mstr_i           1           0           0           0           0           0           3       16.66 
+                                     target_s[0-3]           0           0           0           0           0           0           3        0.00 
+                                    target_s[7-15]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         56 
+Toggled Node Count   =         31 
+Untoggled Node Count =         25 
+
+Toggle Coverage      =      30.66% (65 of 212 bins)
+
+=================================================================================
+=== Instance: /spi_top_tb/dut/u_apb
+=== Design Unit: work.spi_apb_slave
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        56        49         7    87.50%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_top_tb/dut/u_apb
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_apb_slave.v
+------------------------------------IF Branch------------------------------------
+    39                                       481     Count coming in to IF
+    39              1                          2     
+    40              1                        479     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    44                                       793     Count coming in to CASE
+    45              1                        227     
+    46              1                        452     
+    47              1                        113     
+    48              1                          1     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    45                                       227     Count coming in to IF
+    45              2                        113     
+    45              3                        114     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                       452     Count coming in to IF
+    46              2                        113     
+    46              3                        339     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                       339     Count coming in to IF
+    46              4                        226     
+    46              5                        113     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                       113     Count coming in to IF
+    47              2                        113     
+    47              3                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    61                                        14     Count coming in to IF
+    61              1                          2     
+    62              1                         12     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    66                                        12     Count coming in to CASE
+    67              1                          3     
+    68              1                          6     
+    69              1                          3     
+    70              1                    ***0***     
+Branch totals: 3 hits of 4 branches = 75.00%
+
+------------------------------------IF Branch------------------------------------
+    67                                         3     Count coming in to IF
+    67              2                          1     
+    67              3                          2     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                         6     Count coming in to IF
+    68              2                          1     
+    68              3                          5     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    68                                         5     Count coming in to IF
+    68              4                          2     
+    68              5                          3     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                         3     Count coming in to IF
+    69              2                    ***0***     
+    69              3                          3     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    69                                         3     Count coming in to IF
+    69              4                          2     
+    69              5                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       373     Count coming in to IF
+    80              1                          2     
+    88              1                        371     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    91                                       371     Count coming in to IF
+    91              1                         24     
+    96              1                         24     
+                                             323     All False Count
+Branch totals: 3 hits of 3 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    100                                      371     Count coming in to IF
+    100             1                         81     
+                                             290     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    101                                       81     Count coming in to CASE
+    102             1                         27     
+    103             1                          3     
+    104             1                         25     
+    105             1                         25     
+    106             1                          1     
+Branch totals: 5 hits of 5 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    132                                       53     Count coming in to IF
+    132             1                         52     
+    133             1                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    133                                        1     Count coming in to IF
+    133             2                          1     
+    134             1                    ***0***     
+Branch totals: 1 hit of 2 branches = 50.00%
+
+------------------------------------IF Branch------------------------------------
+    134                                  ***0***     Count coming in to IF
+    134             2                    ***0***     
+    135             1                    ***0***     
+Branch totals: 0 hits of 2 branches = 0.00%
+
+------------------------------------IF Branch------------------------------------
+    140                                      263     Count coming in to IF
+    140             1                         32     
+                                             231     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------CASE Branch------------------------------------
+    141                                       32     Count coming in to CASE
+    142             1                          1     
+    143             1                          2     
+    144             1                          2     
+    145             1                          1     
+    146             1                         26     
+    147             1                    ***0***     
+Branch totals: 5 hits of 6 branches = 83.33%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         2         2    50.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_top_tb/dut/u_apb --
+
+  File spi_apb_slave.v
+----------------Focused Condition View-------------------
+Line       45 Item    1  (PSEL_i && ~PENABLE_i)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+      PSEL_i         Y
+   PENABLE_i         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  PSEL_i_0              -                             
+  Row   2:          1  PSEL_i_1              ~PENABLE_i                    
+  Row   3:          1  PENABLE_i_0           PSEL_i                        
+  Row   4:    ***0***  PENABLE_i_1           PSEL_i                        
+
+----------------Focused Condition View-------------------
+Line       96 Item    1  (receive_data_i && mode_ok)
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+  receive_data_i         Y
+         mode_ok         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  receive_data_i_0      -                             
+  Row   2:          1  receive_data_i_1      mode_ok                       
+  Row   3:    ***0***  mode_ok_0             receive_data_i                
+  Row   4:          1  mode_ok_1             receive_data_i                
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                     27        13        14    48.14%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_top_tb/dut/u_apb --
+
+  File spi_apb_slave.v
+----------------Focused Expression View-----------------
+Line       52 Item    1  ((state == 2) && PWRITE_i)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       53 Item    1  ((state == 2) && ~PWRITE_i)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       55 Item    1  (state == 2)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       56 Item    1  ((state == 2) && ~tip_i)
+Expression totals: 1 of 2 input terms covered = 50.00%
+
+    Input Term   Covered  Reason for no coverage   Hint
+   -----------  --------  -----------------------  --------------
+  (state == 2)         Y
+         tip_i         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  (state == 2)_0        -                             
+  Row   2:          1  (state == 2)_1        ~tip_i                        
+  Row   3:          1  tip_i_0               (state == 2)                  
+  Row   4:    ***0***  tip_i_1               (state == 2)                  
+
+----------------Focused Expression View-----------------
+Line       74 Item    1  ((spi_mode_o == 0) || (spi_mode_o == 1))
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       75 Item    1  (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spiswai_o ~& (spi_mode_o == 1)))
+Expression totals: 2 of 7 input terms covered = 28.57%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+         tx_pending         Y
+            mode_ok         Y
+             mstr_o         N  '_0' not hit             Hit '_0'
+              tip_i         N  '_1' not hit             Hit '_1'
+        send_data_o         N  '_1' not hit             Hit '_1'
+          spiswai_o         N  No hits                  Hit '_0' and '_1'
+  (spi_mode_o == 1)         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  tx_pending_0          -                             
+  Row   2:          1  tx_pending_1          ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && mstr_o && mode_ok)
+  Row   3:          1  mode_ok_0             tx_pending                    
+  Row   4:          1  mode_ok_1             ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && mstr_o && tx_pending)
+  Row   5:    ***0***  mstr_o_0              (tx_pending && mode_ok)       
+  Row   6:          1  mstr_o_1              ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ~tip_i && (tx_pending && mode_ok))
+  Row   7:          1  tip_i_0               ((spiswai_o ~& (spi_mode_o == 1)) && ~send_data_o && ((tx_pending && mode_ok) && mstr_o))
+  Row   8:    ***0***  tip_i_1               ((tx_pending && mode_ok) && mstr_o)
+  Row   9:          1  send_data_o_0         ((spiswai_o ~& (spi_mode_o == 1)) && (((tx_pending && mode_ok) && mstr_o) && ~tip_i))
+ Row   10:    ***0***  send_data_o_1         (((tx_pending && mode_ok) && mstr_o) && ~tip_i)
+ Row   11:    ***0***  spiswai_o_0           (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spi_mode_o == 1))
+ Row   12:    ***0***  spiswai_o_1           (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && (spi_mode_o == 1))
+ Row   13:    ***0***  (spi_mode_o == 1)_0   (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && spiswai_o)
+ Row   14:    ***0***  (spi_mode_o == 1)_1   (((((tx_pending && mode_ok) && mstr_o) && ~tip_i) && ~send_data_o) && spiswai_o)
+
+----------------Focused Expression View-----------------
+Line       126 Item    1  (SPI_DR == 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       127 Item    1  (SPI_DR != 0)
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       128 Item    1  (((~ss_i && mstr_o) && modfen) && ~ssoe)
+Expression totals: 0 of 4 input terms covered = 0.00%
+
+  Input Term   Covered  Reason for no coverage   Hint
+ -----------  --------  -----------------------  --------------
+        ss_i         N  '_0' not hit             Hit '_0'
+      mstr_o         N  No hits                  Hit '_0' and '_1'
+      modfen         N  '_1' not hit             Hit '_1'
+        ssoe         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:    ***0***  ss_i_0                (~ssoe && modfen && mstr_o)   
+  Row   2:          1  ss_i_1                -                             
+  Row   3:    ***0***  mstr_o_0              ~ss_i                         
+  Row   4:    ***0***  mstr_o_1              (~ssoe && modfen && ~ss_i)    
+  Row   5:          1  modfen_0              (~ss_i && mstr_o)             
+  Row   6:    ***0***  modfen_1              (~ssoe && (~ss_i && mstr_o))  
+  Row   7:    ***0***  ssoe_0                ((~ss_i && mstr_o) && modfen) 
+  Row   8:    ***0***  ssoe_1                ((~ss_i && mstr_o) && modfen) 
+
+-----------Focused Expression View (Bimodal)------------
+Line       132 Item    1  ((spie ~| sptie)? 1'b0: ((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))))
+Expression totals: 1 of 5 input terms covered = 20.00%
+
+  Input Term   Covered  Reason for no coverage                  Hint
+ -----------  --------  --------------------------------------  --------------
+        spie         Y
+       sptie         N  '_0' hit but '_1' not hit              Hit '_1' for output ->0 or ->1
+        spif         N  '_1' hit but '_0' is not hit           Hit '_0' for output ->0
+        modf         N  No hits                                Hit '_0' and '_1' for different outputs
+       sptef         N  No hits                                Hit '_0' and '_1' for different outputs
+
+    Rows:   Hits(->0)   Hits(->1)  FEC Target            Non-masking condition(s)                                                                                                                   
+
+---------  ----------  ----------  --------------------  -------------------------                                                                                                                  
+ Row   1:           1           0  spie_0                ~sptie, ~(spie ~| sptie), sptie                                                                                                            
+ Row   2:           0           1  spie_1                (((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))) && ~sptie), ~sptie, ~(spie && ~sptie)            
+ Row   3:           1           1  sptie_0               ~spie, spie                                                                                                                                
+ Row   4:           0           0  sptie_1               (((spie && ~sptie)? (spif || modf): ((~spie && sptie)? sptef: ((spif || sptef) || modf))) && ~spie), spie, ~spie                           
+ Row   5:           0           0  spif_0                (~(spie ~| sptie) && (spie && ~sptie) && ~modf), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~modf && ~sptef)           
+ Row   6:           0           1  spif_1                (~(spie ~| sptie) && (spie && ~sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie))                                       
+ Row   7:           0           0  modf_0                (~(spie ~| sptie) && (spie && ~sptie) && ~spif), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~(spif || sptef))          
+ Row   8:           0           0  modf_1                (~(spie ~| sptie) && (spie && ~sptie) && ~spif), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~(spif || sptef))          
+ Row   9:           0           0  sptef_0               (~(spie ~| sptie) && ~(spie && ~sptie) && (~spie && sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~modf && ~spif)
+Row   10:           0           0  sptef_1               (~(spie ~| sptie) && ~(spie && ~sptie) && (~spie && sptie)), (~(spie ~| sptie) && ~(spie && ~sptie) && ~(~spie && sptie) && ~spif)         
+
+
+FSM Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    FSM States                       6         6         0   100.00%
+    FSM Transitions                 10         8         2    80.00%
+
+================================FSM Details================================
+
+FSM Coverage for instance /spi_top_tb/dut/u_apb --
+
+FSM_ID: state
+    Current State Object : state
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  45                IDLE                   0
+  46               SETUP                   1
+  47              ENABLE                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                    IDLE                 142          
+                   SETUP                 226          
+                  ENABLE                 113          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  45                   0                 113          IDLE -> SETUP                 
+  46                   1                 113          SETUP -> ENABLE               
+  46                   2                 113          SETUP -> IDLE                 
+  47                   4                 113          ENABLE -> SETUP               
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  47                   3          ENABLE -> IDLE      
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         4         1    80.00%
+FSM_ID: spi_mode_o
+    Current State Object : spi_mode_o
+    ----------------------
+    State Value MapInfo :
+    ---------------------
+Line          State Name               Value
+----          ----------               -----
+  67             SPI_RUN                   0
+  68            SPI_WAIT                   1
+  69            SPI_STOP                   2
+    Covered States :
+    ----------------
+                   State           Hit_count
+                   -----           ---------
+                 SPI_RUN                   4          
+                SPI_WAIT                   6          
+                SPI_STOP                   4          
+    Covered Transitions :
+    ---------------------
+Line            Trans_ID           Hit_count          Transition          
+----            --------           ---------          ----------          
+  67                   0                   2          SPI_RUN -> SPI_WAIT           
+  68                   1                   2          SPI_WAIT -> SPI_STOP          
+  68                   2                   1          SPI_WAIT -> SPI_RUN           
+  69                   3                   1          SPI_STOP -> SPI_WAIT          
+    Uncovered Transitions :
+    -----------------------
+Line            Trans_ID          Transition          
+----            --------          ----------          
+  69                   4          SPI_STOP -> SPI_RUN 
+
+
+    Summary                       Bins      Hits    Misses  Coverage
+    -------                       ----      ----    ------  --------
+        FSM States                   3         3         0   100.00%
+        FSM Transitions              5         4         1    80.00%
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      56        54         2    96.42%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_top_tb/dut/u_apb --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_apb_slave.v
+    38              1                        481     
+    39              1                          2     
+    40              1                        479     
+    43              1                        793     
+    45              1                        227     
+    46              1                        452     
+    47              1                        113     
+    48              1                          1     
+    52              1                        510     
+    53              1                        510     
+    55              1                        454     
+    56              1                        502     
+    60              1                         14     
+    61              1                          2     
+    62              1                         12     
+    65              1                         12     
+    67              1                          3     
+    68              1                          6     
+    69              1                          3     
+    70              1                    ***0***     
+    74              1                          8     
+    75              1                        116     
+    79              1                        373     
+    81              1                          2     
+    82              1                          2     
+    83              1                          2     
+    84              1                          2     
+    85              1                          2     
+    86              1                          2     
+    87              1                          2     
+    89              1                        371     
+    92              1                         24     
+    93              1                         24     
+    94              1                         24     
+    95              1                         24     
+    97              1                         24     
+    102             1                         27     
+    103             1                          3     
+    104             1                         25     
+    105             1                         25     
+    105             2                         25     
+    122             1                         20     
+    123             1                         27     
+    126             1                         75     
+    127             1                         75     
+    128             1                         56     
+    129             1                         51     
+    131             1                         54     
+    138             1                        263     
+    139             1                        263     
+    142             1                          1     
+    143             1                          2     
+    144             1                          2     
+    145             1                          1     
+    146             1                         26     
+    147             1                    ***0***     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        318       199       119    62.57%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_top_tb/dut/u_apb --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                         SPI_BR[3]           0           0           0           0           0           0           3        0.00 
+                                         SPI_BR[7]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_1[1]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_1[5]           0           0           0           0           0           0           3        0.00 
+                                       SPI_CR_2[2]           0           0           0           0           0           0           3        0.00 
+                                     SPI_CR_2[5-7]           0           0           0           0           0           0           3        0.00 
+                                       SPI_SR[0-4]           0           0           0           0           0           0           3        0.00 
+                                         SPI_SR[6]           0           0           0           0           0           0           3        0.00 
+                                    miso_data_i[3]           0           0           0           0           0           0           3        0.00 
+                                    miso_data_i[5]           0           0           0           0           0           0           3        0.00 
+                                              modf           0           0           0           0           0           0           3        0.00 
+                                             sptie           0           0           0           0           0           0           3        0.00 
+                                              ssoe           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =        119 
+Toggled Node Count   =         99 
+Untoggled Node Count =         20 
+
+Toggle Coverage      =      62.57% (199 of 318 bins)
+
+=================================================================================
+=== Instance: /spi_top_tb/dut/u_baud
+=== Design Unit: work.spi_baud_generator
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        18        18         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_top_tb/dut/u_baud
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_baud_generator.v
+------------------------------------IF Branch------------------------------------
+    41                                        26     Count coming in to IF
+    41              1                         25     
+    41              2                          1     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    46                                      1221     Count coming in to IF
+    46              1                          2     
+    55              1                       1219     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                      1219     Count coming in to IF
+    62              1                       1152     
+    87              1                         67     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    65                                      1152     Count coming in to IF
+    65              1                        384     
+    76              1                        768     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    70                                       384     Count coming in to IF
+    70              1                         96     
+                                             288     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    73                                       384     Count coming in to IF
+    73              1                         96     
+                                             288     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    79                                      1152     Count coming in to IF
+    79              1                        384     
+                                             768     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    81                                       384     Count coming in to IF
+    81              1                         96     
+                                             288     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    83                                       384     Count coming in to IF
+    83              1                         96     
+                                             288     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                      11        11         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_top_tb/dut/u_baud --
+
+  File spi_baud_generator.v
+----------------Focused Condition View-------------------
+Line       40 Item    1  (half_period > 1)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       65 Item    1  (count_s == (half_period - 1))
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       70 Item    1  ((cpol_i == cpha_i) && ~sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       73 Item    1  ((cpol_i != cpha_i) && sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       79 Item    1  (count_s == send_count)
+Condition totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       81 Item    1  ((cpol_i == cpha_i) && sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       83 Item    1  ((cpol_i != cpha_i) && ~sclk_o)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         3         3    50.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_top_tb/dut/u_baud --
+
+  File spi_baud_generator.v
+----------------Focused Expression View-----------------
+Line       29 Item    1  (~ss_i && ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i)))
+Expression totals: 1 of 4 input terms covered = 25.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+               ss_i         Y
+  (spi_mode_i == 0)         N  '_0' not hit             Hit '_0'
+  (spi_mode_i == 1)         N  No hits                  Hit '_0' and '_1'
+          spiswai_i         N  No hits                  Hit '_0' and '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  ss_i_0                ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i))
+  Row   2:          1  ss_i_1                -                             
+  Row   3:    ***0***  (spi_mode_i == 0)_0   (~ss_i && ~((spi_mode_i == 1) && ~spiswai_i))
+  Row   4:          1  (spi_mode_i == 0)_1   ~ss_i                         
+  Row   5:    ***0***  (spi_mode_i == 1)_0   (~ss_i && ~(spi_mode_i == 0)) 
+  Row   6:    ***0***  (spi_mode_i == 1)_1   (~ss_i && ~(spi_mode_i == 0) && ~spiswai_i)
+  Row   7:    ***0***  spiswai_i_0           (~ss_i && ~(spi_mode_i == 0) && (spi_mode_i == 1))
+  Row   8:    ***0***  spiswai_i_1           (~ss_i && ~(spi_mode_i == 0) && (spi_mode_i == 1))
+
+-----------Focused Expression View (Bimodal)------------
+Line       43 Item    1  (cpol_i ^ phase_s)
+Expression totals: 2 of 2 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      25        25         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_top_tb/dut/u_baud --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_baud_generator.v
+    29              1                         60     
+    33              1                         27     
+    37              1                         27     
+    39              1                         28     
+    43              1                        388     
+    44              1                       1221     
+    48              1                          2     
+    49              1                          2     
+    50              1                          2     
+    51              1                          2     
+    52              1                          2     
+    53              1                          2     
+    58              1                       1219     
+    59              1                       1219     
+    60              1                       1219     
+    61              1                       1219     
+    67              1                        384     
+    68              1                        384     
+    71              1                         96     
+    74              1                         96     
+    77              1                        768     
+    82              1                         96     
+    84              1                         96     
+    89              1                         67     
+    90              1                         67     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        254        81       173    31.88%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_top_tb/dut/u_baud --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                              BaudRateDivisor_o[0]           0           0           0           0           0           0           3        0.00 
+                           BaudRateDivisor_o[4-10]           0           0           0           0           0           0           3        0.00 
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                     count_s[2-11]           0           0           0           0           0           0           3        0.00 
+                                  half_period[3-9]           0           0           0           0           0           0           3        0.00 
+                                   half_period[11]           0           0           0           0           0           0           3        0.00 
+                                 send_count[10-11]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         69 
+Toggled Node Count   =         40 
+Untoggled Node Count =         29 
+
+Toggle Coverage      =      31.88% (81 of 254 bins)
+
+=================================================================================
+=== Instance: /spi_top_tb/dut/u_ss
+=== Design Unit: work.spi_slave_select
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                         6         6         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_top_tb/dut/u_ss
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_slave_select.v
+------------------------------------IF Branch------------------------------------
+    27                                      1254     Count coming in to IF
+    27              1                          2     
+    31              1                         24     
+    35              1                       1152     
+    39              1                         76     
+Branch totals: 4 hits of 4 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    47                                        75     Count coming in to IF
+    47              1                          2     
+    48              1                         73     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       4         4         0   100.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_top_tb/dut/u_ss --
+
+  File spi_slave_select.v
+----------------Focused Condition View-------------------
+Line       31 Item    1  (active && send_data_i)
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       35 Item    1  (active && (count_s <= (target_s - 1)))
+Condition totals: 2 of 2 input terms covered = 100.00%
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      6         5         1    83.33%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_top_tb/dut/u_ss --
+
+  File spi_slave_select.v
+----------------Focused Expression View-----------------
+Line       19 Item    1  (mstr_i && ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i)))
+Expression totals: 3 of 4 input terms covered = 75.00%
+
+         Input Term   Covered  Reason for no coverage   Hint
+        -----------  --------  -----------------------  --------------
+             mstr_i         Y
+  (spi_mode_i == 0)         Y
+  (spi_mode_i == 1)         Y
+          spiswai_i         N  '_1' not hit             Hit '_1'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  mstr_i_0              -                             
+  Row   2:          1  mstr_i_1              ((spi_mode_i == 0) || ((spi_mode_i == 1) && ~spiswai_i))
+  Row   3:          1  (spi_mode_i == 0)_0   (mstr_i && ~((spi_mode_i == 1) && ~spiswai_i))
+  Row   4:          1  (spi_mode_i == 0)_1   mstr_i                        
+  Row   5:          1  (spi_mode_i == 1)_0   (mstr_i && ~(spi_mode_i == 0))
+  Row   6:          1  (spi_mode_i == 1)_1   (mstr_i && ~(spi_mode_i == 0) && ~spiswai_i)
+  Row   7:          1  spiswai_i_0           (mstr_i && ~(spi_mode_i == 0) && (spi_mode_i == 1))
+  Row   8:    ***0***  spiswai_i_1           (mstr_i && ~(spi_mode_i == 0) && (spi_mode_i == 1))
+
+----------------Focused Expression View-----------------
+Line       37 Item    1  (count_s == (target_s - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+----------------Focused Expression View-----------------
+Line       38 Item    1  (count_s == (target_s - 1))
+Expression totals: 1 of 1 input term covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      18        18         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_top_tb/dut/u_ss --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File spi_slave_select.v
+    19              1                         16     
+    23              1                         27     
+    26              1                       1254     
+    28              1                          2     
+    29              1                          2     
+    30              1                          2     
+    32              1                         24     
+    33              1                         24     
+    34              1                         24     
+    36              1                       1152     
+    37              1                       1152     
+    38              1                       1152     
+    40              1                         76     
+    41              1                         76     
+    42              1                         76     
+    46              1                         75     
+    47              1                          2     
+    48              1                         73     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        196        71       125    36.22%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_top_tb/dut/u_ss --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                              BaudRateDivisor_i[0]           0           0           0           0           0           0           3        0.00 
+                           BaudRateDivisor_i[4-10]           0           0           0           0           0           0           3        0.00 
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                     target_s[0-3]           0           0           0           0           0           0           3        0.00 
+                                    target_s[7-13]           0           0           0           0           0           0           3        0.00 
+                                      target_s[15]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         56 
+Toggled Node Count   =         35 
+Untoggled Node Count =         21 
+
+Toggle Coverage      =      36.22% (71 of 196 bins)
+
+=================================================================================
+=== Instance: /spi_top_tb/dut/u_shift
+=== Design Unit: work.shift_reg
+=================================================================================
+Branch Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Branches                        24        24         0   100.00%
+
+================================Branch Details================================
+
+Branch Coverage for instance /spi_top_tb/dut/u_shift
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File shift_reg.v
+------------------------------------IF Branch------------------------------------
+    30                                       391     Count coming in to IF
+    30              1                        195     
+    30              2                        196     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    33                                       391     Count coming in to IF
+    33              1                        195     
+    33              2                        196     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    35                                       213     Count coming in to IF
+    35              1                        106     
+    36              1                        107     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    38                                       224     Count coming in to IF
+    38              1                        112     
+    39              1                        112     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    41                                       144     Count coming in to IF
+    41              1                         24     
+    41              2                        120     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    44                                       768     Count coming in to IF
+    44              1                          2     
+    52              1                        766     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    55                                       766     Count coming in to IF
+    55              1                         24     
+    71              1                        742     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    58                                        24     Count coming in to IF
+    58              1                         12     
+    58              2                         12     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    62                                        24     Count coming in to IF
+    62              1                         12     
+    66              1                         12     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    64                                        12     Count coming in to IF
+    64              1                          6     
+    65              1                          6     
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    74                                       742     Count coming in to IF
+    74              1                        180     
+                                             562     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+------------------------------------IF Branch------------------------------------
+    80                                       742     Count coming in to IF
+    80              1                        192     
+                                             550     All False Count
+Branch totals: 2 hits of 2 branches = 100.00%
+
+
+Condition Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Conditions                       5         4         1    80.00%
+
+================================Condition Details================================
+
+Condition Coverage for instance /spi_top_tb/dut/u_shift --
+
+  File shift_reg.v
+----------------Focused Condition View-------------------
+Line       74 Item    1  ((~ss_i && tx_flag) && (tx_count < 8))
+Condition totals: 3 of 3 input terms covered = 100.00%
+
+----------------Focused Condition View-------------------
+Line       80 Item    1  (rx_flag && (rx_count < 8))
+Condition totals: 1 of 2 input terms covered = 50.00%
+
+      Input Term   Covered  Reason for no coverage   Hint
+     -----------  --------  -----------------------  --------------
+         rx_flag         Y
+  (rx_count < 8)         N  '_0' not hit             Hit '_0'
+
+     Rows:       Hits  FEC Target            Non-masking condition(s)      
+ ---------  ---------  --------------------  -------------------------     
+  Row   1:          1  rx_flag_0             -                             
+  Row   2:          1  rx_flag_1             (rx_count < 8)                
+  Row   3:    ***0***  (rx_count < 8)_0      rx_flag                       
+  Row   4:          1  (rx_count < 8)_1      rx_flag                       
+
+
+Expression Coverage:
+    Enabled Coverage              Bins   Covered    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Expressions                      9         9         0   100.00%
+
+================================Expression Details================================
+
+Expression Coverage for instance /spi_top_tb/dut/u_shift --
+
+  File shift_reg.v
+-----------Focused Expression View (Bimodal)------------
+Line       29 Item    1  ((cpol_i == cpha_i)? mosi_send_sclk_i: mosi_send_sclk0_i)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       32 Item    1  ((cpol_i == cpha_i)? miso_receive_sclk_i: miso_receive_sclk0_i)
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+-----------Focused Expression View (Bimodal)------------
+Line       63 Item    1  (lsbfe_i? data_mosi_i[0]: data_mosi_i[7])
+Expression totals: 3 of 3 input terms covered = 100.00%
+
+
+Statement Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Statements                      21        21         0   100.00%
+
+================================Statement Details================================
+
+Statement Coverage for instance /spi_top_tb/dut/u_shift --
+
+    Line         Item                      Count     Source 
+    ----         ----                      -----     ------ 
+  File shift_reg.v
+    28              1                        392     
+    31              1                        392     
+    34              1                        214     
+    37              1                        225     
+    40              1                        146     
+    42              1                        768     
+    46              1                          2     
+    47              1                          2     
+    48              1                          2     
+    49              1                          2     
+    50              1                          2     
+    57              1                         24     
+    58              1                         24     
+    59              1                         24     
+    60              1                         24     
+    63              1                         12     
+    67              1                         12     
+    76              1                        180     
+    77              1                        180     
+    82              1                        192     
+    83              1                        192     
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        144       115        29    79.86%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_top_tb/dut/u_shift --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                    data_miso_o[3]           0           0           0           0           0           0           3        0.00 
+                                    data_miso_o[5]           0           0           0           0           0           0           3        0.00 
+                                       temp_reg[3]           0           0           0           0           0           0           3        0.00 
+                                       temp_reg[5]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         62 
+Toggled Node Count   =         57 
+Untoggled Node Count =          5 
+
+Toggle Coverage      =      79.86% (115 of 144 bins)
+
+=================================================================================
+=== Instance: /spi_top_tb/dut
+=== Design Unit: work.spi_top
+=================================================================================
+Toggle Coverage:
+    Enabled Coverage              Bins      Hits    Misses  Coverage
+    ----------------              ----      ----    ------  --------
+    Toggles                        202       137        65    67.82%
+
+================================Toggle Details================================
+
+Toggle Coverage for instance /spi_top_tb/dut --
+
+                                              Node      1H->0L      0L->1H       0L->Z       Z->0L       1H->Z       Z->H1     ExtMode  "Coverage"
+                                              ---------------------------------------------------------------------------------------------------
+                                          PRESET_n           0           1           0           0           0           0           3       16.66 
+                                        divisor[0]           0           0           0           0           0           0           3        0.00 
+                                     divisor[4-10]           0           0           0           0           0           0           3        0.00 
+                                      miso_data[3]           0           0           0           0           0           0           3        0.00 
+                                      miso_data[5]           0           0           0           0           0           0           3        0.00 
+
+========
+(n*) - Number was not used in coverage calculations performed by extended toggle algorithms.
+
+Extended Toggle Coverage Calculation Criteria:
+-----------------------------------------------
+	ExtMode 1: 0L->1H & 1H->0L & any one 'Z' transition (to/from 'Z').
+	ExtMode 2: 0L->1H & 1H->0L & one transition to 'Z' & one transition from 'Z'.
+	ExtMode 3: 0L->1H & 1H->0L & all 'Z' transitions.
+========
+
+Total Node Count     =         79 
+Toggled Node Count   =         68 
+Untoggled Node Count =         11 
+
+Toggle Coverage      =      67.82% (137 of 202 bins)
+
+
+Total Coverage By Instance (filtered view): 80.18%
+
+End time: 12:36:38 on Dec 20,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

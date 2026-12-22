@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="shift_reg_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="shift_reg_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="999995fs"></ZoomStartTime>
+      <ZoomEndTime time="1000002fs"></ZoomEndTime>
+      <Cursor1Time time="1000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="114"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="22" />
+   <wvobject fp_name="/shift_reg_tb/PCLK" type="logic">
+      <obj_property name="ElementShortName">PCLK</obj_property>
+      <obj_property name="ObjectShortName">PCLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/PRESET_n" type="logic">
+      <obj_property name="ElementShortName">PRESET_n</obj_property>
+      <obj_property name="ObjectShortName">PRESET_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/ss_i" type="logic">
+      <obj_property name="ElementShortName">ss_i</obj_property>
+      <obj_property name="ObjectShortName">ss_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/send_data_i" type="logic">
+      <obj_property name="ElementShortName">send_data_i</obj_property>
+      <obj_property name="ObjectShortName">send_data_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/lsbfe_i" type="logic">
+      <obj_property name="ElementShortName">lsbfe_i</obj_property>
+      <obj_property name="ObjectShortName">lsbfe_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/cpha_i" type="logic">
+      <obj_property name="ElementShortName">cpha_i</obj_property>
+      <obj_property name="ObjectShortName">cpha_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/cpol_i" type="logic">
+      <obj_property name="ElementShortName">cpol_i</obj_property>
+      <obj_property name="ObjectShortName">cpol_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/miso_receive_sclk_i" type="logic">
+      <obj_property name="ElementShortName">miso_receive_sclk_i</obj_property>
+      <obj_property name="ObjectShortName">miso_receive_sclk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/miso_receive_sclk0_i" type="logic">
+      <obj_property name="ElementShortName">miso_receive_sclk0_i</obj_property>
+      <obj_property name="ObjectShortName">miso_receive_sclk0_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/mosi_send_sclk_i" type="logic">
+      <obj_property name="ElementShortName">mosi_send_sclk_i</obj_property>
+      <obj_property name="ObjectShortName">mosi_send_sclk_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/mosi_send_sclk0_i" type="logic">
+      <obj_property name="ElementShortName">mosi_send_sclk0_i</obj_property>
+      <obj_property name="ObjectShortName">mosi_send_sclk0_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/data_mosi_i" type="array">
+      <obj_property name="ElementShortName">data_mosi_i[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_mosi_i[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/miso_i" type="logic">
+      <obj_property name="ElementShortName">miso_i</obj_property>
+      <obj_property name="ObjectShortName">miso_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/receive_data_i" type="logic">
+      <obj_property name="ElementShortName">receive_data_i</obj_property>
+      <obj_property name="ObjectShortName">receive_data_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/mosi_o" type="logic">
+      <obj_property name="ElementShortName">mosi_o</obj_property>
+      <obj_property name="ObjectShortName">mosi_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/data_miso_o" type="array">
+      <obj_property name="ElementShortName">data_miso_o[7:0]</obj_property>
+      <obj_property name="ObjectShortName">data_miso_o[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/incoming_data" type="array">
+      <obj_property name="ElementShortName">incoming_data[7:0]</obj_property>
+      <obj_property name="ObjectShortName">incoming_data[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/mode" type="array">
+      <obj_property name="ElementShortName">mode[31:0]</obj_property>
+      <obj_property name="ObjectShortName">mode[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/order" type="array">
+      <obj_property name="ElementShortName">order[31:0]</obj_property>
+      <obj_property name="ObjectShortName">order[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/index" type="array">
+      <obj_property name="ElementShortName">index[31:0]</obj_property>
+      <obj_property name="ObjectShortName">index[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/shift_reg_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+</wave_config>

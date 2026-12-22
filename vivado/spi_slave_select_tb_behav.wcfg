@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="spi_slave_select_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="spi_slave_select_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="1000001fs"></ZoomEndTime>
+      <Cursor1Time time="1000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="114"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="13" />
+   <wvobject fp_name="/spi_slave_select_tb/PCLK" type="logic">
+      <obj_property name="ElementShortName">PCLK</obj_property>
+      <obj_property name="ObjectShortName">PCLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/PRESET_n" type="logic">
+      <obj_property name="ElementShortName">PRESET_n</obj_property>
+      <obj_property name="ObjectShortName">PRESET_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/mstr_i" type="logic">
+      <obj_property name="ElementShortName">mstr_i</obj_property>
+      <obj_property name="ObjectShortName">mstr_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/spiswai_i" type="logic">
+      <obj_property name="ElementShortName">spiswai_i</obj_property>
+      <obj_property name="ObjectShortName">spiswai_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/send_data_i" type="logic">
+      <obj_property name="ElementShortName">send_data_i</obj_property>
+      <obj_property name="ObjectShortName">send_data_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/spi_mode_i" type="array">
+      <obj_property name="ElementShortName">spi_mode_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_mode_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/div" type="array">
+      <obj_property name="ElementShortName">div[11:0]</obj_property>
+      <obj_property name="ObjectShortName">div[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/receive_data_o" type="logic">
+      <obj_property name="ElementShortName">receive_data_o</obj_property>
+      <obj_property name="ObjectShortName">receive_data_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/ss_o" type="logic">
+      <obj_property name="ElementShortName">ss_o</obj_property>
+      <obj_property name="ObjectShortName">ss_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/tip_o" type="logic">
+      <obj_property name="ElementShortName">tip_o</obj_property>
+      <obj_property name="ObjectShortName">tip_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/low" type="array">
+      <obj_property name="ElementShortName">low[31:0]</obj_property>
+      <obj_property name="ObjectShortName">low[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_slave_select_tb/pulses" type="array">
+      <obj_property name="ElementShortName">pulses[31:0]</obj_property>
+      <obj_property name="ObjectShortName">pulses[31:0]</obj_property>
+   </wvobject>
+</wave_config>

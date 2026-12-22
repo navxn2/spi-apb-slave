@@ -1,0 +1,2 @@
+var g_data = {"data":[{"n":"work.shift_reg","id":2,"zf":1,"tc":91.97,"s":100.00,"b":100.00,"fc":80.00,"fe":100.00,"t":79.86},{"n":"work.spi_apb_slave","id":4,"zf":1,"tc":76.86,"s":96.42,"b":87.50,"fc":50.00,"fe":55.55,"fs":100.00,"ft":80.00,"t":68.54},{"n":"work.spi_baud_generator","id":6,"zf":1,"tc":91.01,"s":100.00,"b":100.00,"fc":100.00,"fe":100.00,"t":55.05},{"n":"work.spi_slave_select","id":8,"zf":1,"tc":87.24,"s":100.00,"b":100.00,"fc":100.00,"fe":100.00,"t":36.22},{"n":"work.spi_top","id":10,"zf":1,"tc":67.82,"t":67.82}]};
+processDuData(g_data);

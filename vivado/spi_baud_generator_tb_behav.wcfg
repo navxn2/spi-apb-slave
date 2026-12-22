@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="spi_baud_generator_tb_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="spi_baud_generator_tb" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0fs"></ZoomStartTime>
+      <ZoomEndTime time="1000001fs"></ZoomEndTime>
+      <Cursor1Time time="1000000fs"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="119"></NameColumnWidth>
+      <ValueColumnWidth column_width="72"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="24" />
+   <wvobject fp_name="/spi_baud_generator_tb/PCLK" type="logic">
+      <obj_property name="ElementShortName">PCLK</obj_property>
+      <obj_property name="ObjectShortName">PCLK</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/PRESET_n" type="logic">
+      <obj_property name="ElementShortName">PRESET_n</obj_property>
+      <obj_property name="ObjectShortName">PRESET_n</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/spiswai_i" type="logic">
+      <obj_property name="ElementShortName">spiswai_i</obj_property>
+      <obj_property name="ObjectShortName">spiswai_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/cpol_i" type="logic">
+      <obj_property name="ElementShortName">cpol_i</obj_property>
+      <obj_property name="ObjectShortName">cpol_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/cpha_i" type="logic">
+      <obj_property name="ElementShortName">cpha_i</obj_property>
+      <obj_property name="ObjectShortName">cpha_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/ss_i" type="logic">
+      <obj_property name="ElementShortName">ss_i</obj_property>
+      <obj_property name="ObjectShortName">ss_i</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/spi_mode_i" type="array">
+      <obj_property name="ElementShortName">spi_mode_i[1:0]</obj_property>
+      <obj_property name="ObjectShortName">spi_mode_i[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/sppr_i" type="array">
+      <obj_property name="ElementShortName">sppr_i[2:0]</obj_property>
+      <obj_property name="ObjectShortName">sppr_i[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/spr_i" type="array">
+      <obj_property name="ElementShortName">spr_i[2:0]</obj_property>
+      <obj_property name="ObjectShortName">spr_i[2:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/sclk_o" type="logic">
+      <obj_property name="ElementShortName">sclk_o</obj_property>
+      <obj_property name="ObjectShortName">sclk_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/miso_receive_sclk_o" type="logic">
+      <obj_property name="ElementShortName">miso_receive_sclk_o</obj_property>
+      <obj_property name="ObjectShortName">miso_receive_sclk_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/miso_receive_sclk0_o" type="logic">
+      <obj_property name="ElementShortName">miso_receive_sclk0_o</obj_property>
+      <obj_property name="ObjectShortName">miso_receive_sclk0_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/mosi_send_sclk_o" type="logic">
+      <obj_property name="ElementShortName">mosi_send_sclk_o</obj_property>
+      <obj_property name="ObjectShortName">mosi_send_sclk_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/mosi_send_sclk0_o" type="logic">
+      <obj_property name="ElementShortName">mosi_send_sclk0_o</obj_property>
+      <obj_property name="ObjectShortName">mosi_send_sclk0_o</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/BaudRateDivisor_o" type="array">
+      <obj_property name="ElementShortName">BaudRateDivisor_o[11:0]</obj_property>
+      <obj_property name="ObjectShortName">BaudRateDivisor_o[11:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/errors" type="array">
+      <obj_property name="ElementShortName">errors[31:0]</obj_property>
+      <obj_property name="ObjectShortName">errors[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/a" type="array">
+      <obj_property name="ElementShortName">a[31:0]</obj_property>
+      <obj_property name="ObjectShortName">a[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/b" type="array">
+      <obj_property name="ElementShortName">b[31:0]</obj_property>
+      <obj_property name="ObjectShortName">b[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/m" type="array">
+      <obj_property name="ElementShortName">m[31:0]</obj_property>
+      <obj_property name="ObjectShortName">m[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/k" type="array">
+      <obj_property name="ElementShortName">k[31:0]</obj_property>
+      <obj_property name="ObjectShortName">k[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/h" type="array">
+      <obj_property name="ElementShortName">h[31:0]</obj_property>
+      <obj_property name="ObjectShortName">h[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/oldclk" type="logic">
+      <obj_property name="ElementShortName">oldclk</obj_property>
+      <obj_property name="ObjectShortName">oldclk</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/expected_mr" type="logic">
+      <obj_property name="ElementShortName">expected_mr</obj_property>
+      <obj_property name="ObjectShortName">expected_mr</obj_property>
+   </wvobject>
+   <wvobject fp_name="/spi_baud_generator_tb/expected_ms" type="logic">
+      <obj_property name="ElementShortName">expected_ms</obj_property>
+      <obj_property name="ObjectShortName">expected_ms</obj_property>
+   </wvobject>
+</wave_config>

@@ -1,0 +1,7 @@
+read_file -type verilog spi_baud_generator.v
+read_file -type verilog shift_reg.v
+read_file -type verilog spi_slave_select.v
+read_file -type verilog spi_apb_slave.v
+read_file -type verilog spi_top.v
+set_option top spi_top
+current_methodology /home/cad/eda/SYNOPSYS/spyglass_vX-2025.06/spyglass/X-2025.06/SPYGLASS_HOME/GuideWare/latest/block/rtl_handoff

@@ -1,0 +1,452 @@
+Info: [VCS_SAVE_RESTORE_INFO] ASLR (Address Space Layout Randomization) is detected on the machine. To enable $save functionality, ASLR will be switched off and simv re-executed.
+Please use '-no_save' simv switch to avoid this.
+
+                           Design Compiler Graphical 
+                                 DC Ultra (TM)
+                                  DFTMAX (TM)
+                              Power Compiler (TM)
+                                 DesignWare (R)
+                                 DC Expert (TM)
+                               Design Vision (TM)
+                               HDL Compiler (TM)
+                               VHDL Compiler (TM)
+                                  DFT Compiler
+                               Design Compiler(R)
+
+                 Version X-2025.06 for linux64 - May 27, 2025 
+
+                    Copyright (c) 1988 - 2025 Synopsys, Inc.
+   This software and the associated documentation are proprietary to Synopsys,
+ Inc. This software may only be used in accordance with the terms and conditions
+ of a written license agreement with Synopsys, Inc. All other use, reproduction,
+   or distribution of this software is strictly prohibited.  Licensed Products
+     communicate with Synopsys servers for the purpose of providing software
+    updates, detecting software piracy and verifying that customers are using
+    Licensed Products in conformity with the applicable License Key for such
+  Licensed Products. Synopsys will use information gathered in connection with
+    this process to deliver software updates and pursue software pirates and
+                                   infringers.
+
+ Inclusivity & Diversity - Visit SolvNetPlus to read the "Synopsys Statement on
+            Inclusivity and Diversity" (Refer to article 000036315 at
+                        https://solvnetplus.synopsys.com)
+Initializing...
+Current time:       Sun Dec 20 13:06:21 2026
+Hostname:           mavenserver-RH4
+CPU Model:          Intel(R) Xeon(R) Gold 6438Y+
+CPU Details:        Cores = 1 : Sockets = 1 : Cache Size = 61440 KB : Freq = 3.33 GHz
+OS:                 Linux 5.14.0-687.30.1.el9_8.x86_64
+RAM:                250 GB (Free  36 GB)
+Swap:                63 GB (Free  39 GB)
+Work Filesystem:    /home2 mounted to /dev/mapper/home1_VG-home2
+Tmp Filesystem:     / mounted to /dev/mapper/rhel-root
+Work Disk:          10238 GB (Free 6481 GB)
+Tmp Disk:           111 GB (Free  83 GB)
+
+CPU Load: 540%, Ram Free: 36 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+set LIB "/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db"
+/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db
+set_app_var target_library $LIB
+/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db
+set_app_var link_library   "* $LIB"
+* /home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db
+define_design_lib WORK -path ./dc_work
+1
+analyze -format verilog {shift_reg.v spi_baud_generator.v spi_slave_select.v spi_apb_slave.v spi_top.v}
+Running PRESTO HDLC
+Compiling source file ./shift_reg.v
+Compiling source file ./spi_baud_generator.v
+Compiling source file ./spi_slave_select.v
+Compiling source file ./spi_apb_slave.v
+Compiling source file ./spi_top.v
+Presto compilation completed successfully.
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db'
+1
+elaborate spi_top
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/gtech.db'
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/standard.sldb'
+  Loading link library 'ssc_core'
+  Loading link library 'gtech'
+Running PRESTO HDLC
+Presto compilation completed successfully. (spi_top)
+Module: spi_top, Ports: 31, Input: 17, Output: 14, Inout: 0
+Module: spi_top, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+Information: Module spi_top report end. (ELAB-965)
+Elaborated 1 design.
+Current design is now 'spi_top'.
+Information: Building the design 'spi_apb_slave'. (HDL-193)
+
+Statistics for case statements in always block in file
+	'./spi_apb_slave.v'
+============================================================
+|    Line    |  full/ parallel  |      block location      |
+============================================================
+|     44     |    auto/auto     | always block at line 43  |
+|     66     |    auto/auto     | always block at line 65  |
+|     88     |    auto/auto     | always block at line 82  |
+|    153     |    auto/auto     | always block at line 150 |
+============================================================
+
+Inferred memory devices in process in routine 'spi_apb_slave' in file
+	 ./spi_apb_slave.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|      state_reg      | Flip-flop |   2   |  Y  | N  | None  | Async | N  |  38  |
+|   spi_mode_o_reg    | Flip-flop |   2   |  Y  | N  | None  | Async | N  |  60  |
+|    SPI_CR_2_reg     | Flip-flop |   8   |  Y  | N  | None  | Async | N  |  82  |
+|     SPI_BR_reg      | Flip-flop |   8   |  Y  | N  | None  | Async | N  |  82  |
+|    SPI_CR_1_reg     | Flip-flop |   6   |  Y  | N  | Async | Async | N  |  82  |
+|   mosi_data_o_reg   | Flip-flop |   8   |  Y  | N  | None  | Async | N  |  98  |
+|   send_data_o_reg   | Flip-flop |   1   |  N  | N  | None  | Async | N  |  98  |
+|     SPI_DR_reg      | Flip-flop |   8   |  Y  | N  | None  | Async | N  | 109  |
+|   tx_pending_reg    | Flip-flop |   1   |  N  | N  | None  | Async | N  | 109  |
+==================================================================================
+Presto compilation completed successfully. (spi_apb_slave)
+Module: spi_apb_slave, Ports: 60, Input: 27, Output: 33, Inout: 0
+Module: spi_apb_slave, Registers: 46, Async set/reset: 46, Sync set/reset: 0
+Information: Module spi_apb_slave report end. (ELAB-965)
+Information: Building the design 'spi_baud_generator'. (HDL-193)
+
+Inferred memory devices in process in routine 'spi_baud_generator' in file
+	 ./spi_baud_generator.v'.
+=======================================================================================
+|      Register Name       |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+=======================================================================================
+|       count_s_reg        | Flip-flop |  12   |  Y  | N  | None  | Async | N  |  44  |
+| miso_receive_sclk_o_reg  | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+| miso_receive_sclk0_o_reg | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+|  mosi_send_sclk0_o_reg   | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+|   mosi_send_sclk_o_reg   | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+|       phase_s_reg        | Flip-flop |   1   |  N  | N  | None  | Async | N  |  44  |
+=======================================================================================
+Presto compilation completed successfully. (spi_baud_generator)
+Module: spi_baud_generator, Ports: 31, Input: 14, Output: 17, Inout: 0
+Module: spi_baud_generator, Registers: 17, Async set/reset: 17, Sync set/reset: 0
+Information: Module spi_baud_generator report end. (ELAB-965)
+Information: Building the design 'spi_slave_select'. (HDL-193)
+
+Inferred memory devices in process in routine 'spi_slave_select' in file
+	 ./spi_slave_select.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+|      rcv_s_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  26  |
+|     count_s_reg     | Flip-flop |  16   |  Y  | N  | Async | None  | N  |  26  |
+|      ss_o_reg       | Flip-flop |   1   |  N  | N  | Async | None  | N  |  26  |
+| receive_data_o_reg  | Flip-flop |   1   |  N  | N  | None  | Async | N  |  46  |
+==================================================================================
+Presto compilation completed successfully. (spi_slave_select)
+Module: spi_slave_select, Ports: 22, Input: 19, Output: 3, Inout: 0
+Module: spi_slave_select, Registers: 19, Async set/reset: 19, Sync set/reset: 0
+Information: Module spi_slave_select report end. (ELAB-965)
+Information: Building the design 'shift_reg'. (HDL-193)
+
+Inferred memory devices in process in routine 'shift_reg' in file
+	 ./shift_reg.v'.
+==================================================================================
+|    Register Name    |   Type    | Width | Bus | MB |  Set  | Reset | ST | Line |
+==================================================================================
+| shift_register_reg  | Flip-flop |   8   |  Y  | N  | None  | Async | N  |  42  |
+|     mosi_o_reg      | Flip-flop |   1   |  N  | N  | None  | Async | N  |  42  |
+|    tx_count_reg     | Flip-flop |   4   |  Y  | N  | None  | Async | N  |  42  |
+|    rx_count_reg     | Flip-flop |   4   |  Y  | N  | None  | Async | N  |  42  |
+|    temp_reg_reg     | Flip-flop |   8   |  Y  | N  | None  | Async | N  |  42  |
+==================================================================================
+Statistics for MUX_OPs
+======================================================
+| block name/line  | Inputs | Outputs | # sel inputs |
+======================================================
+|   shift_reg/76   |   8    |    1    |      3       |
+======================================================
+Presto compilation completed successfully. (shift_reg)
+Module: shift_reg, Ports: 30, Input: 21, Output: 9, Inout: 0
+Module: shift_reg, Registers: 25, Async set/reset: 25, Sync set/reset: 0
+Information: Module shift_reg report end. (ELAB-965)
+1
+current_design spi_top
+Current design is 'spi_top'.
+{spi_top}
+link
+
+  Linking design 'spi_top'
+  Using the following designs and libraries:
+  --------------------------------------------------------------------------
+  * (5 designs)               /home2/WBRN36/SNavinK/APB_SPI_2026/APB_SPI_PROJECT/spi_top.db, etc
+  ssc_core (library)          /home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db
+
+Information: Summary of messages issued during linking: (LINK-1806)
+No messages were issued during linking.
+1
+uniquify
+1
+check_design
+ 
+****************************************
+check_design summary:
+Version:     X-2025.06
+Date:        Sun Dec 20 13:06:21 2026
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Cells                                                               6
+    Cells do not drive (LINT-1)                                     6
+--------------------------------------------------------------------------------
+
+Warning: In design 'spi_baud_generator', cell 'B_5' does not drive any nets. (LINT-1)
+Warning: In design 'spi_baud_generator', cell 'C192' does not drive any nets. (LINT-1)
+Warning: In design 'spi_slave_select', cell 'C115' does not drive any nets. (LINT-1)
+Warning: In design 'shift_reg', cell 'B_13' does not drive any nets. (LINT-1)
+Warning: In design 'shift_reg', cell 'C300' does not drive any nets. (LINT-1)
+Warning: In design 'shift_reg', cell 'C305' does not drive any nets. (LINT-1)
+1
+create_clock -name clk -period 10 [get_ports PCLK]
+1
+set_input_delay  2 -clock clk [remove_from_collection [all_inputs] [get_ports PCLK]]
+1
+set_output_delay 2 -clock clk [all_outputs]
+1
+compile_ultra
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/libraries/syn/dw_foundation.sldb'
+Warning: DesignWare synthetic library dw_foundation.sldb is added to the synthetic_library in the current command. (UISN-40)
+Information: Performing leakage power optimization. (PWR-850)
+CPU Load: 8%, Ram Free: 36 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+Analyzing: "/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db"
+Library analysis succeeded.
+Information: Evaluating DesignWare library utilization. (UISN-27)
+
+============================================================================
+| DesignWare Building Block Library  |         Version         | Available |
+============================================================================
+| Basic DW Building Blocks           | X-2025.06-DWBB_202506.0 |     *     |
+| Licensed DW Building Blocks        | X-2025.06-DWBB_202506.0 |     *     |
+============================================================================
+
+====================================================================================================
+| Flow Information                                                                                 |
+----------------------------------------------------------------------------------------------------
+| Flow         | Design Compiler WLM                                                               |
+| Command Line | compile_ultra                                                                     |
+====================================================================================================
+| Design Information                                      | Value                                  |
+====================================================================================================
+| Number of Scenarios                                     | 0                                      |
+| Leaf Cell Count                                         | 455                                    |
+| Number of User Hierarchies                              | 4                                      |
+| Sequential Cell Count                                   | 107                                    |
+| Macro Count                                             | 0                                      |
+| Pad Count                                               | 0                                      |
+| Number of Power Domains                                 | 0                                      |
+| Number of Path Groups                                   | 2                                      |
+| Number of VT Class                                      | 0                                      |
+| Number of Clocks                                        | 1                                      |
+| Number of Dont Touch Cells                              | 110                                    |
+| Number of Dont Touch Nets                               | 0                                      |
+| Number of Size Only Cells                               | 0                                      |
+| Design with Target Library Subset (with clock_path)     | false  (false )                        |
+| Design with UPF Data                                    | false                                  |
+====================================================================================================
+Information: Sequential output inversion is enabled.  SVF file must be used for formal verification. (OPT-1208)
+
+Information: There are 6 potential problems in your design. Please run 'check_design' for more information. (LINT-99)
+
+  Simplifying Design 'spi_top'
+
+Loaded alib file './alib-52/core_typ.db.alib'
+Module: DW01_NAND2, Ports: 3, Input: 2, Output: 1, Inout: 0
+Module: DW01_NAND2, Registers: 0, Async set/reset: 0, Sync set/reset: 0
+  Building model 'DW01_NAND2'
+Information: Ungrouping hierarchy u_apb before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_baud before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_ss before Pass 1 (OPT-776)
+Information: Ungrouping hierarchy u_shift before Pass 1 (OPT-776)
+Information: Ungrouping 4 of 5 hierarchies before Pass 1 (OPT-775)
+CPU Load: 9%, Ram Free: 35 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+Information: State dependent leakage is now switched from on to off.
+
+  Beginning Pass 1 Mapping
+  ------------------------
+  Processing 'spi_top'
+Information: Added key list 'DesignWare' to design 'spi_top'. (DDB-72)
+Information: The register 'u_apb/SPI_CR_2_reg[7]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_apb/SPI_CR_2_reg[6]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_apb/SPI_CR_2_reg[5]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_apb/SPI_CR_2_reg[2]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_apb/SPI_BR_reg[7]' is a constant and will be removed. (OPT-1206)
+Information: The register 'u_apb/SPI_BR_reg[3]' is a constant and will be removed. (OPT-1206)
+ Implement Synthetic for 'spi_top'.
+CPU Load: 9%, Ram Free: 35 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+
+  Updating timing information
+Information: Updating design information... (UID-85)
+Warning: Main library 'ssc_core' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Warning: Target library(s) are not characterized for internal power.  Compile with power constraints is NOT recommended. (PWR-13)
+
+  Beginning Mapping Optimizations  (Ultra High effort)
+  -------------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:02   32724.7      0.00       0.0       0.0                              0.0000
+    0:00:02   32724.7      0.00       0.0       0.0                              0.0000
+
+  Beginning Constant Register Removal
+  -----------------------------------
+    0:00:02   32724.7      0.00       0.0       0.0                              0.0000
+    0:00:02   32724.7      0.00       0.0       0.0                              0.0000
+
+  Beginning Global Optimizations
+  ------------------------------
+  Numerical Synthesis (Phase 1)
+  Numerical Synthesis (Phase 2)
+  Global Optimization (Phase 1)
+  Global Optimization (Phase 2)
+  Global Optimization (Phase 3)
+  Global Optimization (Phase 4)
+  Global Optimization (Phase 5)
+  Global Optimization (Phase 6)
+  Global Optimization (Phase 7)
+  Global Optimization (Phase 8)
+  Global Optimization (Phase 9)
+  Global Optimization (Phase 10)
+  Global Optimization (Phase 11)
+  Global Optimization (Phase 12)
+  Global Optimization (Phase 13)
+  Global Optimization (Phase 14)
+  Global Optimization (Phase 15)
+  Global Optimization (Phase 16)
+  Global Optimization (Phase 17)
+  Global Optimization (Phase 18)
+  Global Optimization (Phase 19)
+  Global Optimization (Phase 20)
+  Global Optimization (Phase 21)
+  Global Optimization (Phase 22)
+  Global Optimization (Phase 23)
+  Global Optimization (Phase 24)
+  Global Optimization (Phase 25)
+  Global Optimization (Phase 26)
+  Global Optimization (Phase 27)
+  Global Optimization (Phase 28)
+  Global Optimization (Phase 29)
+  Global Optimization (Phase 30)
+
+  Beginning Isolate Ports
+  -----------------------
+
+  Beginning Delay Optimization
+  ----------------------------
+    0:00:02   28347.0      0.45       0.5       8.1                              0.0000
+    0:00:02   28455.4      0.00       0.0       8.1                              0.0000
+    0:00:02   28455.4      0.00       0.0       8.1                              0.0000
+    0:00:02   28412.0      0.00       0.0       8.1                              0.0000
+    0:00:02   28412.0      0.00       0.0       8.1                              0.0000
+    0:00:02   28412.0      0.00       0.0       8.1                              0.0000
+
+  Beginning WLM Backend Optimization
+  --------------------------------------
+    0:00:02   28330.8      0.00       0.0       8.1                              0.0000
+    0:00:02   28330.8      0.00       0.0       8.1                              0.0000
+    0:00:02   28330.8      0.00       0.0       8.1                              0.0000
+    0:00:02   28330.8      0.00       0.0       8.1                              0.0000
+    0:00:02   28330.8      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+
+
+  Beginning Design Rule Fixing  (max_capacitance)
+  ----------------------------
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:02   28336.2      0.00       0.0       8.1                              0.0000
+  Global Optimization (Phase 31)
+  Global Optimization (Phase 32)
+  Global Optimization (Phase 33)
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+
+                                  TOTAL                                                
+   ELAPSED            WORST NEG   SETUP    DESIGN                              LEAKAGE 
+    TIME      AREA      SLACK     COST    RULE COST         ENDPOINT            POWER  
+  --------- --------- --------- --------- --------- ------------------------- ---------
+    0:00:02   28336.2      0.00       0.0       0.0                              0.0000
+    0:00:02   28227.8      0.00       0.0       0.0                              0.0000
+    0:00:02   28227.8      0.00       0.0       0.0                              0.0000
+    0:00:02   28227.8      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28222.4      0.00       0.0       0.0                              0.0000
+    0:00:02   28189.9      0.00       0.0       0.0                              0.0000
+CPU Load: 9%, Ram Free: 35 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+Loading db file '/home/cad/eda/SYNOPSYS/Design_compiler/syn/X-2025.06/doc/syn/dv_tutorial/risc_design/libs/core_typ.db'
+
+
+Note: Symbol # after min delay cost means estimated hold TNS across all active scenarios 
+
+
+  Optimization Complete
+  ---------------------
+Information: State dependent leakage is now switched from off to on.
+Warning: Main library 'ssc_core' does not specify the following unit required for power: 'Leakage Power'. (PWR-424)
+Information: Propagating switching activity (low effort zero delay simulation). (PWR-6)
+CPU Load: 9%, Ram Free: 35 GB, Swap Free: 39 GB, Work Disk Free: 6481 GB, Tmp Disk Free: 83 GB
+Information: Total number of MV cells in the design.
+----------------------------------------------------------------------------------------------------
+ MV Cells                                           Total Number                                   
+----------------------------------------------------------------------------------------------------
+ Level Shifter:                                     0                                             
+ Enable Level Shifter:                              0                                             
+ Isolation Cell:                                    0                                             
+ Retention Cell:                                    0                                             
+ Retention Clamp Cell:                              0                                             
+ Switch Cell:                                       0                                             
+ Always-On Cell:                                    0                                             
+ Repeater Cell:                                     0                                             
+
+----------------------------------------------------------------------------------------------------
+Unmapped MV Cells 
+----------------------------------------------------------------------------------------------------
+0 Isolation Cells are unmapped 
+0 Retention Clamp Cells are unmapped 
+----------------------------------------------------------------------------------------------------
+1
+report_area   > reports/area.rpt
+report_timing > reports/timing.rpt
+report_power  > reports/power.rpt
+report_qor    > reports/qor.rpt
+change_names -rules verilog -hierarchy
+1
+write -format verilog -hierarchy -output results/spi_top_netlist.v
+Writing verilog file '/home2/WBRN36/SNavinK/APB_SPI_2026/APB_SPI_PROJECT/results/spi_top_netlist.v'.
+1
+write_sdc results/spi_top.sdc
+1
+write -format ddc -hierarchy -output results/spi_top.ddc
+Writing ddc file 'results/spi_top.ddc'.
+1
+exit
+
+Memory usage for this session 169 Mbytes.
+Memory usage for this session including child processes 169 Mbytes.
+CPU usage for this session 45 seconds ( 0.01 hours ).
+Elapsed time for this session 44 seconds ( 0.01 hours ).
+
+Thank you...
